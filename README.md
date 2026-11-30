@@ -23,7 +23,7 @@ jobs:
     name: publiccode.yml validation
     steps:
     - uses: actions/checkout@v5
-    - uses: italia/publiccode-parser-action@v1
+    - uses: publiccodeyml/publiccode-parser-action@v1
       with:
         publiccode: 'publiccode.yml'
 ```
@@ -41,7 +41,7 @@ jobs:
     name: publiccode.yml validation
     steps:
     - uses: actions/checkout@v5
-    - uses: italia/publiccode-parser-action@v1
+    - uses: publiccodeyml/publiccode-parser-action@v1
       with:
         publiccode: 'publiccode.yml' # relative path to your publiccode.yml
         comment-on-pr: true
@@ -55,7 +55,7 @@ To disable all checks that reference external resources, including remote URLs
 and local files (e.g. `logo: img/logo.svg`, `screenshots: [img/screen.png]`):
 
 ```yml
-- uses: italia/publiccode-parser-action@v1
+- uses: publiccodeyml/publiccode-parser-action@v1
   with:
     publiccode: 'publiccode.yml'
     no-external-checks: true
@@ -65,7 +65,7 @@ To only skip checks that require network connections (URL reachability and
 oEmbed) while still checking that local files exist in the repository:
 
 ```yml
-- uses: italia/publiccode-parser-action@v1
+- uses: publiccodeyml/publiccode-parser-action@v1
   with:
     publiccode: 'publiccode.yml'
     no-network: true
